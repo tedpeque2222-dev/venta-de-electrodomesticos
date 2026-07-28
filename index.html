@@ -1,13 +1,99 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abisai Joyas</title>
+    <title>Lumina | Joyería y Regalos Exclusivos</title>
     <link rel="stylesheet" href="style.css">
-
+    
+    <!-- Fuentes elegantes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Iconos para WhatsApp -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <h1>Abisai Joyas</h1>
+
+    <!-- Luz ambiental de fondo animada pura en CSS -->
+    <div class="ambient-light"></div>
+    <div class="ambient-light light-2"></div>
+
+    <!-- Encabezado con efecto Vidrio -->
+    <header class="glass-header slide-down">
+        <div class="logo">LUMINA</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#colecciones">Colecciones</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+    </header>
+
+    <!-- Sección Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="animate-subtitle delay-1">Colección Exclusiva</h2>
+            <h1 class="animate-title delay-2">Brillo que<br>Trasciende</h1>
+            <p class="animate-text delay-3">Descubre joyas finas y regalos memorables diseñados para capturar la esencia de tus momentos más preciados.</p>
+            <a href="#colecciones" class="btn-gold animate-btn delay-4">Explorar Piezas</a>
+        </div>
+    </section>
+
+    <!-- Sección de Galería / Colecciones -->
+    <section id="colecciones" class="collections">
+        <h2 class="section-title">Nuestras Obras Maestras</h2>
+        <div class="grid">
+            
+            <!-- Tarjeta 1 -->
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="card-overlay">
+                    <h3>Anillos</h3>
+                    <p>La promesa de un instante eterno</p>
+                    <span class="card-line"></span>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1599643478514-4a42095ce807?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="card-overlay">
+                    <h3>Collares</h3>
+                    <p>Elegancia que abraza tu esencia</p>
+                    <span class="card-line"></span>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="card-overlay">
+                    <h3>Regalos</h3>
+                    <p>Detalles únicos para personas únicas</p>
+                    <span class="card-line"></span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer minimalista -->
+    <footer id="nosotros">
+        <div class="logo">LUMINA</div>
+        <p>Diseño exclusivo. Calidad incomparable.</p>
+        <p class="copyright">© 2026 Lumina. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <!-- Reemplaza el '591XXXXXXXX' por tu número real con código de país -->
+    <a href="https://wa.me/591XXXXXXXX?text=Hola,%20me%20encantaría%20saber%20más%20sobre%20sus%20joyas%20y%20regalos." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <div class="pulse-ring"></div>
+    </a>
+
 </body>
 </html>
